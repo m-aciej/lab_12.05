@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pl" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Dodaj produkt</title>
+</head>
+<body>
+<h1>Dodaj nowy produkt</h1>
+<form th:action="@{/add}" th:object="${produkt}" method="post">
+    <label>Nazwa:</label>
+    <input type="text" th:field="*{nazwa}" />
+    <br/>
+    <label>Opis:</label>
+    <input type="text" th:field="*{opis}" />
+    <br/>
+    <button type="submit">Zapisz</button>
+</form>
+<a th:href="@{/}">Powrót</a>
+</body>
+</html>
